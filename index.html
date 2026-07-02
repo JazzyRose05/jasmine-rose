@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmine Rose - Digital Product Designer & Creative Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">✨ Jasmine</div>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+            </nav>
+            <div class="theme-toggle">
+                <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Jasmine</h1>
+            <p class="hero-subtitle">
+                I'm a <span class="typewriter" id="typewriter"></span>
+            </p>
+            <p class="hero-description">
+                Crafting beautiful digital experiences through design and code. 
+                Passionate about creating intuitive interfaces and bringing ideas to life.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-decorative">
+            <div class="draggable-element star" data-type="star">⭐</div>
+            <div class="draggable-element heart" data-type="heart">💜</div>
+            <div class="draggable-element sparkle" data-type="sparkle">✨</div>
+        </div>
+    </section>
+
+    <!-- About/Scrapbook Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <div class="decorative-line"></div>
+        </div>
+        
+        <div class="scrapbook-grid">
+            <div class="scrapbook-card polaroid">
+                <div class="polaroid-content">
+                    <p>📚 Passionate about UX/UI design and front-end development</p>
+                </div>
+                <p class="polaroid-label">design lover</p>
+            </div>
+            
+            <div class="scrapbook-card polaroid">
+                <div class="polaroid-content">
+                    <p>💻 Full-stack designer with skills in digital product design, UI/UX, and web development</p>
+                </div>
+                <p class="polaroid-label">creative coder</p>
+            </div>
+            
+            <div class="scrapbook-card polaroid">
+                <div class="polaroid-content">
+                    <p>🎨 Experienced in 3D modeling, logo design, and branding</p>
+                </div>
+                <p class="polaroid-label">3D artist</p>
+            </div>
+            
+            <div class="scrapbook-card polaroid">
+                <div class="polaroid-content">
+                    <p>🌟 Creating whimsical, interactive experiences that delight users</p>
+                </div>
+                <p class="polaroid-label">experience designer</p>
+            </div>
+        </div>
+
+        <div class="draggable-container">
+            <div class="draggable-element sticker" data-type="sticker">★</div>
+            <div class="draggable-element sticker" data-type="sticker">♡</div>
+            <div class="draggable-element sticker" data-type="sticker">✧</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Here are some of the projects I've worked on recently</p>
+        </div>
+
+        <!-- Project Categories Filter -->
+        <div class="project-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="3d">3D Modeling</button>
+            <button class="filter-btn" data-category="logo">Logo Design</button>
+            <button class="filter-btn" data-category="product">Digital Product</button>
+            <button class="filter-btn" data-category="social">Social Media</button>
+            <button class="filter-btn" data-category="ui">UI Design</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+            <!-- 3D Modeling Projects -->
+            <div class="project-card" data-category="3d">
+                <div class="project-image" style="background: linear-gradient(135deg, #5A3C62, #384466);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">3D Product Visualization</h3>
+                    <p class="project-description">Interactive 3D models showcasing product designs with smooth animations</p>
+                    <div class="project-tags">
+                        <span class="tag">Blender</span>
+                        <span class="tag">Three.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logo Design Projects -->
+            <div class="project-card" data-category="logo">
+                <div class="project-image" style="background: linear-gradient(135deg, #3A6A6B, #498496);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">Brand Identity System</h3>
+                    <p class="project-description">Complete logo and branding package including color palettes and typography</p>
+                    <div class="project-tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">Illustrator</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Digital Product Design -->
+            <div class="project-card" data-category="product">
+                <div class="project-image" style="background: linear-gradient(135deg, #89B7C2, #5A3C62);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">Medi-Mate Health App</h3>
+                    <p class="project-description">Full-stack health tracking application with real-time data visualization</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Firebase</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media Design -->
+            <div class="project-card" data-category="social">
+                <div class="project-image" style="background: linear-gradient(135deg, #498496, #89B7C2);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">Social Campaign Graphics</h3>
+                    <p class="project-description">Engaging social media content and campaign graphics for multiple platforms</p>
+                    <div class="project-tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">Canva</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UI Design Project -->
+            <div class="project-card" data-category="ui">
+                <div class="project-image" style="background: linear-gradient(135deg, #384466, #3A6A6B);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">Travel Booking Platform UI</h3>
+                    <p class="project-description">Comprehensive UI kit for an intuitive travel booking experience</p>
+                    <div class="project-tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">Prototyping</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">Prototype</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Another Project -->
+            <div class="project-card" data-category="product">
+                <div class="project-image" style="background: linear-gradient(135deg, #5A3C62, #89B7C2);"></div>
+                <div class="project-content">
+                    <h3 class="project-title">E-Commerce Dashboard</h3>
+                    <p class="project-description">Admin dashboard with analytics, inventory management, and reporting tools</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Charts.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link details-btn">Details</a>
+                        <a href="#" class="project-link code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="draggable-container">
+            <div class="draggable-element sparkle" data-type="sparkle">✨</div>
+            <div class="draggable-element star" data-type="star">⭐</div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="section-header">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">My professional journey</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Software Engineer Intern</h3>
+                    <p class="timeline-company">Apple</p>
+                    <p class="timeline-date">May 2026 - August 2026</p>
+                    <p class="timeline-location">📍 Cupertino, CA</p>
+                    <p class="timeline-description">
+                        Incoming software engineer intern for WebKit Layout & Rendering team. 
+                        Working on browser optimization and rendering pipeline improvements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Mobile Software Developer Intern</h3>
+                    <p class="timeline-company">Opalink</p>
+                    <p class="timeline-date">November 2025 - Present</p>
+                    <p class="timeline-location">📍 Orlando, FL</p>
+                    <p class="timeline-description">
+                        Shipped production React Native features to 3,400+ users across 80+ businesses. 
+                        Collaborated with frontend components and backend REST APIs. 
+                        Managed tasks using Agile sprint cycles.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Undergraduate Research Assistant</h3>
+                    <p class="timeline-company">APPLeSEED Lab</p>
+                    <p class="timeline-date">May 2025 - Present</p>
+                    <p class="timeline-location">📍 Orlando, FL</p>
+                    <p class="timeline-description">
+                        Operated BIOPAC systems and analyzed physiological data. 
+                        Applied biostatistics for 15+ research studies. 
+                        Maintained CITI Program certifications for ethical research standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <h2 class="section-title">Skills & Tools</h2>
+            <p class="section-subtitle">Technologies I work with</p>
+        </div>
+
+        <div class="skills-container">
+            <div class="skills-cloud" id="skillsCloud">
+                <!-- Skills will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Certifications Section -->
+        <div class="certifications">
+            <h3 class="certifications-title">Certifications & Credentials</h3>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-badge" style="background: linear-gradient(135deg, #5A3C62, #384466);">AWS</div>
+                    <h4>AWS Academy Cloud Foundations</h4>
+                    <p>Academy Graduate</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge" style="background: linear-gradient(135deg, #3A6A6B, #498496);">AWS</div>
+                    <h4>AWS Certified Cloud Practitioner</h4>
+                    <p>Amazon Web Services</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge" style="background: linear-gradient(135deg, #89B7C2, #5A3C62);">CITI</div>
+                    <h4>Research Compliance Certifications</h4>
+                    <p>Multiple specializations in human research ethics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Jasmine Rose. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link" title="GitHub">GitHub</a>
+                <a href="#" class="social-link" title="LinkedIn">LinkedIn</a>
+                <a href="#" class="social-link" title="Email">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        ↑ Back to top
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
